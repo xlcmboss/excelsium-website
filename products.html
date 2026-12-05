@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products · Excelsium</title>
+<meta name="description" content="Excelsium builds an agile, low-cost, multi-band, multi-orbit, multi-mission space payload, plus engineering services and space avionics. Redondo Beach, California.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a href="index.html" aria-label="Excelsium home"><img src="img/logo-horizontal-dark.png" alt="Excelsium" width="720" height="151"></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="products.html" aria-current="page">Products</a>
+      <a href="engineering.html">Engineering services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="product">
+    <div class="prod">
+      <img class="peek" src="img/peek.jpg" srcset="img/peek-1200.jpg 1200w, img/peek.jpg 2400w" sizes="100vw" alt="A partial view of the Excelsium payload, mostly in shadow" width="2400" height="1200">
+      <div class="wrap">
+        <p class="label">Products</p>
+        <h2>Something new is taking shape.</h2>
+        <p class="sub">An agile, low-cost, multi-band, multi-orbit, multi-mission payload.</p>
+        <a class="go" href="contact.html">Hear about it first</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo-horizontal-dark.png" alt="Excelsium" width="720" height="151">
+    <span>© <span id="yr">2026</span> Excelsium LLC. All rights reserved.</span>
+  </div>
+</footer>
+<script>
+{ document.getElementById('yr').textContent = new Date().getFullYear(); }
+</script>
+</body>
+</html>
