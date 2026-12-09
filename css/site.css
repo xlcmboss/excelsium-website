@@ -52,8 +52,12 @@ h2{font-size:clamp(30px,3.8vw,46px);max-width:20ch}
 .prod p.sub{margin-top:22px;max-width:40ch;font-size:clamp(17px,1.6vw,20px);color:#cfcadb}
 .go{display:inline-block;margin-top:34px;color:var(--ember);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(242,140,40,.5);padding-bottom:3px}
 .go:hover{border-color:var(--ember)}
-.astro{margin-top:clamp(56px,7vw,96px)}
-.astro h3{font-family:"Exo 2",Arial,sans-serif;font-weight:500;color:var(--gold);font-size:clamp(24px,2.6vw,32px);margin:0}
+/* Astrover: full-width image with the text over its dark left side, like the products page */
+#astrover{padding:0;border-top:0}
+.astro-hero{min-height:min(80svh,760px);align-items:center}
+.astro-hero img.peek{object-position:70% 50%}
+.astro-hero .wrap{padding-block:clamp(48px,9vh,110px)}
+.astro-hero h3{font-family:"Exo 2",Arial,sans-serif;font-weight:500;color:var(--gold);font-size:clamp(30px,3.6vw,48px);line-height:1.15;margin:0;max-width:16ch}
 /* Astrover */
 .shots{display:grid;gap:28px;margin-top:48px}
 .shots figure{margin:0}
@@ -93,6 +97,8 @@ footer img{height:26px;width:auto;display:block}
   .intro-hero{min-height:70svh;padding-top:48px}
   .prod{min-height:88svh}
   .prod img.peek{object-position:70% 50%}
+  .astro-hero{align-items:flex-end;min-height:88svh}
+  .astro-hero img.peek{object-position:62% 30%}
   .prod::after{background:linear-gradient(0deg,rgba(11,11,20,1) 0%,rgba(11,11,20,.75) 42%,rgba(11,11,20,.15) 75%)}
 }
 
