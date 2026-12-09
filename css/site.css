@@ -92,7 +92,7 @@ figcaption{margin-top:10px;color:var(--mute);font-size:14px}
 address{font-style:normal;margin-top:28px;color:#cfcadb}
 
 footer{padding:36px 0 44px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:flex-end;align-items:center}
 footer img{height:26px;width:auto;display:block}
 
 @media(max-width:820px){
