@@ -60,7 +60,7 @@ h2{font-size:clamp(30px,3.8vw,46px);max-width:20ch}
 .astro-hero h3{font-family:"Exo 2",Arial,sans-serif;font-weight:500;color:var(--gold);font-size:clamp(30px,3.6vw,48px);line-height:1.15;margin:0;max-width:16ch}
 /* Engineering Services: drafting graphic on the right, text over it on the left */
 .eng-hero{position:relative;overflow:hidden}
-.eng-hero .eng-art{position:absolute;top:0;right:0;height:100%;width:58%;object-fit:cover;object-position:68% center;z-index:0}
+.eng-hero .eng-art{position:absolute;top:0;right:0;height:100%;width:70%;object-fit:cover;object-position:right center;z-index:0}
 .eng-hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,11,20,.96) 0%,rgba(11,11,20,.85) 40%,rgba(11,11,20,0) 66%)}
 .eng-hero .wrap{position:relative;z-index:2}
 .eng-hero .svc{grid-template-columns:minmax(0,1fr);max-width:640px;gap:36px}
